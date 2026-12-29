@@ -66,6 +66,9 @@
     --darken-30: hsl(0, 0%, 0%, 0.30);
     --darken-40: hsl(0, 0%, 0%, 0.40);
     --darken-50: hsl(0, 0%, 0%, 0.50);
+    --darken-60: hsl(0, 0%, 0%, 0.60);
+    --darken-70: hsl(0, 0%, 0%, 0.70);
+    --darken-80: hsl(0, 0%, 0%, 0.80);
     /* White overlays */
     --lighten-02: hsl(0, 0%, 100%, 0.02);
     --lighten-05: hsl(0, 0%, 100%, 0.05);
@@ -75,6 +78,10 @@
     --lighten-30: hsl(0, 0%, 100%, 0.30);
     --lighten-40: hsl(0, 0%, 100%, 0.40);
     --lighten-50: hsl(0, 0%, 100%, 0.50);
+    --lighten-60: hsl(0, 0%, 100%, 0.60);
+    --lighten-70: hsl(0, 0%, 100%, 0.70);
+    --lighten-80: hsl(0, 0%, 100%, 0.80);
+
 
     /* 
      * App configurations 
@@ -132,4 +139,10 @@
     --card-border-radius: 8px;
     --card-border-thin: 1.5px;
     --card-border-thick: 3px;
+
+    --main-background-color: var(--secondary-10);
+}
+
+.text-blue {
+    color: blue;
 }

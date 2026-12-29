@@ -1,0 +1,12 @@
+
+.button-primary {
+    padding: 8px 16px 8px 16px;
+    background-color: var(--primary-60);
+    color: var(--darken-80);
+    border-radius: 10px;
+    border: none;
+    transition: background-color 0.15s ease;
+}
+.button-primary:hover {
+    background-color: var(--primary-70);
+}

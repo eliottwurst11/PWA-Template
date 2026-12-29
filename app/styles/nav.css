@@ -4,8 +4,9 @@ nav {
     flex-direction: row;
     gap: 8px;
     align-items: center;
-    background-color: var(--primary-05);
+    background-color: var(--secondary-08);
     padding-right: 16px;
     padding-left: 16px;
     height: var(--top-nav-height);
+    border-bottom: 2px solid var(--secondary-15);
 }

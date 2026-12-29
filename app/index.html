@@ -10,7 +10,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="icon" href="icon-512.png" sizes="512x512">
-  <link rel="stylesheet" href="styles/styles.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   
@@ -26,12 +26,9 @@
       </h1>
     </div>
     <div class="card-list">
-      <div class="card-solid card-1">
-        <h2>hello, world!</h2>
-      </div>
-
       <div class="card-left card-3">
-        <h2>hello, mars!</h2>
+        <p class="body-text">hello, mars!</p>
+        <p class="list-display"></p>
       </div>
 
       <div class="card-solid card-2">
@@ -39,13 +36,42 @@
           Links:
         </p>
         <li><a href="pages/template.html">Template page</a></li>
-        <li><a href="pages/template.html">Template page (again)</a></li>
       </div>
     </div>
+    <button class="button-primary">Add list</button>
   </main>
   
   <footer class="footer-link">
     ©Eliott Wurst
   </footer>
 
+  <script src="scripts/storage_functions.js"></script>
+  <script>
+    const data = load();
+
+    data.lists.push({ title: "Test list" });
+    save(data);
+
+    document.querySelector(".body-text").textContent = data.lists.length + " lists saved";
+
+    
+    const lines = [];
+    for (const list of data.lists) 
+    {
+      lines.push(list.title);
+
+      for (const item of list.items || []) 
+      {
+        lines.push("  - " + item.text);
+
+        for (const sub of item.sublist?.items || []) 
+        {
+          lines.push("      - " + sub.text);
+        }
+      }
+    }
+    const listDisplay = document.querySelector(".list-display");
+    listDisplay.textContent = lines.join("\n")
+
+  </script>
 </body>
