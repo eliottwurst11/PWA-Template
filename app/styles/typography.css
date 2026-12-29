@@ -1,0 +1,41 @@
+
+* {
+    font-family: "jost";
+    font-size: 18px;
+    color: var(--neutral-100);
+}
+
+h1 {
+    font-family: "fjalla one";
+    font-size: 3rem;
+}
+h2 {
+    font-family: "jost";
+    font-weight: 1000;
+    font-size: 2rem;
+}
+h3 {
+    font-family: "jost";
+    font-weight: 1000;
+    font-size: 1.75rem;
+}
+h4 {
+    font-family: "jost";
+    font-size: 1.5rem;
+}
+h5 {
+    font-family: "jost";
+    font-size: 1.25rem;
+    font-style: italic;
+}
+h6 {
+    font-family: "jost";
+    font-size: 1.15rem;
+    font-style: italic;
+}
+
+p, div {
+    color: var(--neutral-80);
+    font-family: "charis";
+    font-size: 1rem;
+}

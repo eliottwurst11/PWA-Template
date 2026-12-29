@@ -1,0 +1,40 @@
+
+
+.card-solid,
+.card-left {
+    padding: 8px 16px 8px 16px;
+    border-style: solid;
+    border-radius: var(--card-border-radius);
+    border-width: var(--card-border-thin);
+}
+.card-left {
+    border-width: 0 0 0 var(--card-border-thick);
+}
+
+.card-1 {
+    background-color: var(--lighten-05);
+    border-color: var(--lighten-05);
+}
+.card-2 {
+    background-color: var(--primary-overlay-20);
+    border-color: var(--primary-overlay-20);
+}
+.card-3 {
+    background-color: var(--lighten-05);
+    border-color: var(--primary-overlay-50);
+}
+
+.card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.title-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+    padding: 48px;
+}

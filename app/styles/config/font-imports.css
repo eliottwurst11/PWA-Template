@@ -1,0 +1,28 @@
+@font-face {
+    font-family: 'charis';
+    src: url('../../res/fonts/charis/CharisSIL-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'alfa slab one';
+    src: url('../../res/fonts/alfa_slab_one/AlfaSlabOne-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'fjalla one';
+    src: url('../../res/fonts/fjalla_one/FjallaOne-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'jost';
+    src: url('../../res/fonts/jost/Jost-VariableFont_wght.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}

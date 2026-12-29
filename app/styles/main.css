@@ -1,0 +1,6 @@
+
+main {
+    background-color: var(--secondary-10);
+    padding: 8px;
+    min-height: var(--main-min-height);
+}

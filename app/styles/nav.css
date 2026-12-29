@@ -1,0 +1,11 @@
+
+nav {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+    background-color: var(--primary-05);
+    padding-right: 16px;
+    padding-left: 16px;
+    height: var(--top-nav-height);
+}

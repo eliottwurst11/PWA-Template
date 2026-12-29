@@ -1,0 +1,15 @@
+
+footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: var(--cobalt-08);
+    padding-right: 12px;
+    padding-left: 12px;
+    height: var(--footer-height);
+}
+.footer-link {
+    color: var(--lighten-20);
+}

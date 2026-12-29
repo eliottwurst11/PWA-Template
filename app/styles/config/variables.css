@@ -1,0 +1,135 @@
+
+:root {
+
+    /* 
+     * CONSTANTS 
+     */
+
+    /* Solid colors */
+    --cobalt-05: hsl(193, 9%, 5%);
+    --cobalt-08: hsl(193, 9%, 8%);
+    --cobalt-10: hsl(193, 9%, 10%);
+    --cobalt-15: hsl(193, 9%, 15%);
+    --cobalt-20: hsl(193, 9%, 20%);
+    --cobalt-30: hsl(193, 9%, 30%);
+    --cobalt-40: hsl(193, 9%, 40%);
+    --cobalt-50: hsl(193, 9%, 50%);
+    --cobalt-60: hsl(193, 9%, 60%);
+    --cobalt-70: hsl(193, 9%, 70%);
+    --cobalt-80: hsl(193, 9%, 80%);
+    --cobalt-90: hsl(193, 9%, 90%);
+    --cobalt-95: hsl(193, 9%, 95%);
+    --cobalt-98: hsl(193, 9%, 98%);
+
+    --sea-05: hsl(190, 51%, 5%);
+    --sea-08: hsl(190, 51%, 8%);
+    --sea-10: hsl(190, 51%, 10%);
+    --sea-15: hsl(190, 51%, 15%);
+    --sea-20: hsl(190, 51%, 20%);
+    --sea-30: hsl(190, 51%, 30%);
+    --sea-40: hsl(190, 51%, 40%);
+    --sea-50: hsl(190, 51%, 50%);
+    --sea-60: hsl(190, 51%, 60%);
+    --sea-70: hsl(190, 51%, 70%);
+    --sea-80: hsl(190, 51%, 80%);
+    --sea-90: hsl(190, 51%, 90%);
+    --sea-95: hsl(190, 51%, 95%);
+    --sea-98: hsl(190, 51%, 98%);
+
+    --neutral-00: #000000;
+    --neutral-02: hsl(0, 0%, 2%);
+    --neutral-05: hsl(0, 0%, 5%);
+    --neutral-08: hsl(0, 0%, 8%);
+    --neutral-10: hsl(0, 0%, 10%);
+    --neutral-15: hsl(0, 0%, 15%);
+    --neutral-20: hsl(0, 0%, 20%);
+    --neutral-25: hsl(0, 0%, 25%);
+    --neutral-30: hsl(0, 0%, 30%);
+    --neutral-40: hsl(0, 0%, 40%);
+    --neutral-50: hsl(0, 0%, 50%);
+    --neutral-60: hsl(0, 0%, 60%);
+    --neutral-70: hsl(0, 0%, 70%);
+    --neutral-80: hsl(0, 0%, 80%);
+    --neutral-85: hsl(0, 0%, 85%);
+    --neutral-90: hsl(0, 0%, 90%);
+    --neutral-95: hsl(0, 0%, 95%);
+    --neutral-98: hsl(0, 0%, 98%);
+    --neutral-100:#ffffff;
+
+    /* Semi-transparent colors */
+    /* Black overlays */
+    --darken-02: hsl(0, 0%, 0%, 0.02);
+    --darken-05: hsl(0, 0%, 0%, 0.05);
+    --darken-10: hsl(0, 0%, 0%, 0.10);
+    --darken-15: hsl(0, 0%, 0%, 0.15);
+    --darken-20: hsl(0, 0%, 0%, 0.20);
+    --darken-30: hsl(0, 0%, 0%, 0.30);
+    --darken-40: hsl(0, 0%, 0%, 0.40);
+    --darken-50: hsl(0, 0%, 0%, 0.50);
+    /* White overlays */
+    --lighten-02: hsl(0, 0%, 100%, 0.02);
+    --lighten-05: hsl(0, 0%, 100%, 0.05);
+    --lighten-10: hsl(0, 0%, 100%, 0.10);
+    --lighten-15: hsl(0, 0%, 100%, 0.15);
+    --lighten-20: hsl(0, 0%, 100%, 0.20);
+    --lighten-30: hsl(0, 0%, 100%, 0.30);
+    --lighten-40: hsl(0, 0%, 100%, 0.40);
+    --lighten-50: hsl(0, 0%, 100%, 0.50);
+
+    /* 
+     * App configurations 
+     */
+    --primary-05: var(--sea-05);
+    --primary-08: var(--sea-08);
+    --primary-10: var(--sea-10);
+    --primary-15: var(--sea-15);
+    --primary-20: var(--sea-20);
+    --primary-30: var(--sea-30);
+    --primary-40: var(--sea-40);
+    --primary-50: var(--sea-50);
+    --primary-60: var(--sea-60);
+    --primary-70: var(--sea-70);
+    --primary-80: var(--sea-80);
+    --primary-90: var(--sea-90);
+    --primary-95: var(--sea-95);
+    --primary-98: var(--sea-98);
+    --primary-overlay-02: color-mix(in srgb, var(--primary-50) 2%, transparent);
+    --primary-overlay-05: color-mix(in srgb, var(--primary-50) 5%, transparent);
+    --primary-overlay-10: color-mix(in srgb, var(--primary-50) 10%, transparent);
+    --primary-overlay-15: color-mix(in srgb, var(--primary-50) 15%, transparent);
+    --primary-overlay-20: color-mix(in srgb, var(--primary-50) 20%, transparent);
+    --primary-overlay-30: color-mix(in srgb, var(--primary-50) 30%, transparent);
+    --primary-overlay-40: color-mix(in srgb, var(--primary-50) 40%, transparent);
+    --primary-overlay-50: color-mix(in srgb, var(--primary-50) 50%, transparent);
+
+    --secondary-05: var(--cobalt-05);
+    --secondary-08: var(--cobalt-08);
+    --secondary-10: var(--cobalt-10);
+    --secondary-15: var(--cobalt-15);
+    --secondary-20: var(--cobalt-20);
+    --secondary-30: var(--cobalt-30);
+    --secondary-40: var(--cobalt-40);
+    --secondary-50: var(--cobalt-50);
+    --secondary-60: var(--cobalt-60);
+    --secondary-70: var(--cobalt-70);
+    --secondary-80: var(--cobalt-80);
+    --secondary-90: var(--cobalt-90);
+    --secondary-95: var(--cobalt-95);
+    --secondary-98: var(--cobalt-98);
+    --secondary-overlay-02: color-mix(in srgb, var(--secondary-50) 2%, transparent);
+    --secondary-overlay-05: color-mix(in srgb, var(--secondary-50) 5%, transparent);
+    --secondary-overlay-10: color-mix(in srgb, var(--secondary-50) 10%, transparent);
+    --secondary-overlay-15: color-mix(in srgb, var(--secondary-50) 15%, transparent);
+    --secondary-overlay-20: color-mix(in srgb, var(--secondary-50) 20%, transparent);
+    --secondary-overlay-30: color-mix(in srgb, var(--secondary-50) 30%, transparent);
+    --secondary-overlay-40: color-mix(in srgb, var(--secondary-50) 40%, transparent);
+    --secondary-overlay-50: color-mix(in srgb, var(--secondary-50) 50%, transparent);
+
+    --top-nav-height: 64px;
+    --main-min-height: calc(100vh - var(--top-nav-height) - var(--footer-height));
+    --footer-height: 64px;
+
+    --card-border-radius: 8px;
+    --card-border-thin: 1.5px;
+    --card-border-thick: 3px;
+}
